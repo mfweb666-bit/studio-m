@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio M - Cílios e Bronzeamento</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(to bottom, #ffe6f0, #fff);
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        header {
+            background-color: #ff99cc;
+            color: white;
+            padding: 20px;
+        }
+        h1 {
+            margin: 0;
+        }
+        .links {
+            margin: 30px 0;
+        }
+        .links a {
+            display: inline-block;
+            margin: 10px;
+            padding: 15px 25px;
+            background-color: #ff66b2;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 18px;
+        }
+        .links a:hover {
+            background-color: #e055a3;
+        }
+        .agendamento {
+            margin: 40px auto;
+            max-width: 400px;
+            padding: 20px;
+            background-color: #fff0f5;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .agendamento input, .agendamento select {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+        .agendamento button {
+            background-color: #ff66b2;
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        .agendamento button:hover {
+            background-color: #e055a3;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Studio M</h1>
+        <p>Serviços de Cílios e Bronzeamento</p>
+    </header>
+
+    <div class="links">
+        <a href="https://www.instagram.com/studiom" target="_blank">Instagram</a>
+        <a href="https://wa.me/5599999999999" target="_blank">WhatsApp</a>
+    </div>
+
+    <div class="agendamento">
+        <h2>Agende seu horário</h2>
+        <form>
+            <input type="text" placeholder="Seu nome" required>
+            <input type="email" placeholder="Seu e-mail" required>
+            <select required>
+                <option value="">Escolha o serviço</option>
+                <option value="cilios">Extensão de Cílios</option>
+                <option value="bronze">Bronzeamento</option>
+            </select>
+            <input type="date" required>
+            <button type="submit">Pagar sinal e agendar</button>
+        </form>
+    </div>
+</body>
+</html>
